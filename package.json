@@ -1,0 +1,16 @@
+{
+  "name": "mastra-studio-vercel",
+  "version": "1.0.0",
+  "description": "Mastra Studio deployed as a static SPA on Vercel",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "mastra studio"
+  },
+  "devDependencies": {
+    "mastra": "latest"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
